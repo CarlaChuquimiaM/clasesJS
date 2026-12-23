@@ -1,0 +1,107 @@
+:root {
+  --amarillo: #f7df1e;
+  --negro: #17150a;
+  --activo: #d1005b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--amarillo);
+  color: var(--negro);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main { width: 100%; max-width: min(920px, 120vh); }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+button { font: inherit; cursor: pointer; }
+
+button:focus-visible {
+  outline: 4px solid var(--negro);
+  outline-offset: 4px;
+}
+
+#silenciar {
+  min-width: 9.5em;
+  padding: 12px 20px;
+  border: 3px solid var(--negro);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--negro);
+  font-weight: 600;
+}
+
+#silenciar[aria-pressed="true"] {
+  background: var(--negro);
+  color: var(--amarillo);
+}
+
+.mesa {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.pad {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  aspect-ratio: 1;
+  padding: clamp(10px, 2vw, 20px);
+  border: 0;
+  border-radius: 12px;
+  background: var(--negro);
+  color: #fff;
+  text-align: left;
+  touch-action: manipulation;
+  transition: background-color 120ms, transform 120ms;
+}
+
+.pad kbd {
+  font: inherit;
+  font-size: clamp(2rem, 8vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pad span { font-size: clamp(0.8rem, 2vw, 1.15rem); }
+
+.pad.activo {
+  background: var(--activo);
+  transform: scale(0.94);
+  transition: none; /* se enciende al instante y se apaga suave */
+}
+
+.ayuda { margin: 24px 0 0; font-size: 1.15rem; }
+
+@media (max-width: 480px) {
+  .mesa { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pad { transition: none; }
+  .pad.activo { transform: none; }
+}

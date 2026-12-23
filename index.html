@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mesa de sonidos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 id="titulo">Mesa de sonidos</h1>
+        <button id="silenciar" type="button" aria-pressed="false">
+          Silenciar
+        </button>
+      </header>
+
+     <div class="mesa">
+        <button class="pad" type="button" data-tecla="KeyQ" data-sonido="do">
+          <kbd>Q</kbd><span>Do</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyW" data-sonido="mi">
+          <kbd>W</kbd><span>Mi</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyE" data-sonido="sol">
+          <kbd>E</kbd><span>Sol</span>
+        </button>
+        <button
+          class="pad"
+          type="button"
+          data-tecla="KeyR"
+          data-sonido="doAgudo"
+        >
+          <kbd>R</kbd><span>Do agudo</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyA" data-sonido="bombo">
+          <kbd>A</kbd><span>Bombo</span>
+        </button>
+        <button class="pad" type="button" data-tecla="KeyS" data-sonido="caja">
+          <kbd>S</kbd><span>Caja</span>
+        </button>
+        <button
+          class="pad"
+          type="button"
+          data-tecla="KeyD"
+          data-sonido="platillo"
+        >
+          <kbd>D</kbd><span>Platillo</span>
+        </button>
+        <button
+          class="pad"
+          type="button"
+          data-tecla="KeyF"
+          data-sonido="campana"
+        >
+          <kbd>F</kbd><span>Campana</span>
+        </button>
+      </div>
+
+      <p class="ayuda">Presiona una tecla o haz clic en un pad.</p>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
