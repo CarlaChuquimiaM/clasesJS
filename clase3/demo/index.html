@@ -1,35 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Demo clase 2: Caja de la tienda</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main>
-    <h1>Caja de la tienda</h1>
-    <p>Escribe un precio y un descuento. Prueba también a escribir letras.</p>
-    <section class="zona">
-      <div class="controles">
-        <label>Precio (Bs) <input type="text" id="precio" value="200"></label>
-        <label>Descuento (%) <input type="text" id="descuento" value="15"></label>
-      </div>
-      <p class="grande" id="ticket" aria-live="polite"></p>
-    </section>
-    <section class="zona">
-      <h2>¿Sumar o pegar?</h2>
-      <div class="controles">
-        <label>A <input type="text" id="a" value="20"></label>
-        <label>B <input type="text" id="b" value="5"></label>
-      </div>
-      <table>
-        <tr><th>Código</th><th>Resultado</th><th>Tipo</th></tr>
-        <tr><td><code>a + b</code></td><td class="grande" id="pegado"></td><td><code id="tipo-pegado"></code></td></tr>
-        <tr><td><code>Number(a) + Number(b)</code></td><td class="grande" id="sumado"></td><td><code id="tipo-sumado"></code></td></tr>
-      </table>
-    </section>
-  </main>
-  <script src="main.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo clase 2: Caja de la tienda</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Caja de la tienda</h1>
+      <p>Escribe un precio y un descuento. Prueba también a escribir letras.</p>
+      <section class="zona">
+        <div class="controles">
+          <label
+            >Precio (Bs) <input type="text" id="precio" value="200"
+          /></label>
+          <label
+            >Descuento (%) <input type="text" id="descuento" value="15"
+          /></label>
+        </div>
+        <p class="grande" id="ticket" aria-live="polite"></p>
+      </section>
+      <section class="zona">
+        <h2>¿Sumar o pegar?</h2>
+        <div class="controles">
+          <label>A <input type="text" id="a" value="20" /></label>
+          <label>B <input type="text" id="b" value="5" /></label>
+        </div>
+        <table>
+          <tr>
+            <th>Código</th>
+            <th>Resultado</th>
+            <th>Tipo</th>
+          </tr>
+          <tr>
+            <td><code>a + b</code></td>
+            <td class="grande" id="pegado"></td>
+            <td><code id="tipo-pegado"></code></td>
+          </tr>
+          <tr>
+            <td><code>Number(a) + Number(b)</code></td>
+            <td class="grande" id="sumado"></td>
+            <td><code id="tipo-sumado"></code></td>
+          </tr>
+        </table>
+      </section>
+    </main>
+    <script src="main.js"></script>
+  </body>
 </html>

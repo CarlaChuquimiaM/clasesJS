@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo clase 3: ¿Puede subir a la montaña rusa?</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>¿Puede subir a la montaña rusa?</h1>
+      <p>
+        Mueve la altura y marca las casillas. La línea iluminada es la que
+        decidió.
+      </p>
+      <div class="dos">
+        <section class="zona">
+          <p>
+            <label
+              >Altura:
+              <span class="grande"><span id="valor-altura"></span> cm</span>
+              <input type="range" id="altura" min="100" max="180" value="130"
+            /></label>
+          </p>
+          <p>
+            <label class="linea"
+              ><input type="checkbox" id="entrada" checked /> Tiene
+              entrada</label
+            >
+          </p>
+          <p>
+            <label class="linea"
+              ><input type="checkbox" id="acompanado" /> Va con un adulto</label
+            >
+          </p>
+          <p class="grande" id="mensaje" aria-live="polite"></p>
+        </section>
+        <section class="zona">
+          <h2>Qué camino tomó el programa</h2>
+          <div class="codigo" id="codigo">
+            <span>if (!tieneEntrada)</span>
+            <span>else if (altura &lt; 120)</span>
+            <span>else if (altura &lt; 140 &amp;&amp; !vaConAdulto)</span>
+            <span>else</span>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>

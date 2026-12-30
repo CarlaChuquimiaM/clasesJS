@@ -1,6 +1,6 @@
 
 const producto = "  Mochila  "; // tiene espacios de más: trim() los quita
-const moneda = "Bs";
+const moneda = "$us";
 
 function hacerTicket(textoPrecio, textoDescuento) {
   const precio = Number(textoPrecio);
@@ -24,7 +24,7 @@ function actualizar() {
   const ticket = hacerTicket(buscar("#precio").value, buscar("#descuento").value);
   buscar("#ticket").textContent = ticket;
   buscar("#ticket").classList.toggle("mal", ticket.startsWith("Eso no"));
-  
+
   const a = buscar("#a").value;
   const b = buscar("#b").value;
   const pegado = a + b;
