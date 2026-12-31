@@ -1,4 +1,4 @@
-// CLASE 3. Comparaciones y condicionales
+// CLASE 4. Comparaciones y condicionales
 
 // Ejercicio 1. Entrada al cine
 // La película es para mayores de 16. Si edad es 16 o más, muestra "Puedes pasar".

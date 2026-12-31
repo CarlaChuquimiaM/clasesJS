@@ -1,6 +1,5 @@
-
-const alturaMinima = 100;    
-const alturaSinAdulto = 140; 
+const alturaMinima = 130;
+const alturaSinAdulto = 150;
 let mensaje;
 let camino; // qué línea se ilumina en la página (0, 1, 2 o 3)
 

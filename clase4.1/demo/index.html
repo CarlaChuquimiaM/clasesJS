@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo clase 4: El bucle, vuelta por vuelta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>El bucle, vuelta por vuelta</h1>
+    <p>Poblaciones en millones. ¿Cuánto suman y cuántas pasan de <span id="limite"></span>?</p>
+    <section class="zona">
+      <h2>La lista</h2>
+      <ul class="fichas" id="lista"></ul>
+      <p id="vacia" hidden>La lista está vacía: <code>poblaciones.length</code> es 0.</p>
+    </section>
+    <section class="zona">
+      <div class="controles">
+        <button type="button" id="siguiente">Siguiente vuelta</button>
+        <button type="button" id="reiniciar">Reiniciar</button>
+        <button type="button" id="agregar">push(28)</button>
+        <button type="button" id="vaciar">Lista vacía</button>
+      </div>
+      <p id="relato" aria-live="polite"></p>
+      <table>
+        <tr><th><code>poblacion</code></th><th><code>total</code> (acumulador)</th><th><code>contador</code></th></tr>
+        <tr><td class="grande" id="actual"></td><td class="grande" id="total"></td><td class="grande" id="contador"></td></tr>
+      </table>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
